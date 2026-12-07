@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS filter_group_off (uid TEXT NOT NULL, gid TEXT NOT NULL, saved TEXT NOT NULL, ts TEXT NOT NULL, PRIMARY KEY (uid, gid))
