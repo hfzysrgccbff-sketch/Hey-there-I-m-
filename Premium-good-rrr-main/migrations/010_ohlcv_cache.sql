@@ -1,0 +1,15 @@
+CREATE TABLE ohlcv_cache (
+  pool TEXT NOT NULL,
+  tf INTEGER NOT NULL,
+  ts INTEGER NOT NULL,
+  o REAL NOT NULL, h REAL NOT NULL, l REAL NOT NULL, c REAL NOT NULL, v REAL NOT NULL DEFAULT 0,
+  PRIMARY KEY (pool, tf, ts)
+);
+CREATE TABLE ohlcv_fetch (
+  pool TEXT NOT NULL,
+  tf INTEGER NOT NULL,
+  fetched_at INTEGER NOT NULL,
+  min_ts INTEGER,
+  max_ts INTEGER,
+  PRIMARY KEY (pool, tf)
+)
